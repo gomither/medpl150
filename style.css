@@ -2,12 +2,34 @@ body {
     background-color: #FADADD;
     font-family: Arial, sans-serif;
     text-align: center;
+    margin: 20px;
 }
 
 h1 {
     color: red;
 }
 
+h2 {
+    color: #8B0000;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
 img {
-    border-radius: 25px;
+    border-radius: 10px;
+    max-width: 90%;
+}
+
+a {
+    color: #8B0000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+    text-decoration: underline;
 }
